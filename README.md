@@ -1,4 +1,5 @@
 Netfi – Full‑Stack Telecom Recharge Management System
+
 🧩 Introduction
 In today’s digital-first world, telecom operators and service providers are constantly evolving their online recharge platforms. I built Netfi — a full-stack, role-based telecom recharge management system — to address this growing need. Netfi allows regular users to explore prepaid and postpaid mobile plans, browse add-on packs, and recharge their numbers. At the same time, admins can fully manage telecom plans and add-ons through a secure, intuitive dashboard.
 
